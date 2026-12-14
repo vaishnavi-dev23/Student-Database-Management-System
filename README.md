@@ -1,42 +1,78 @@
-# Student Database Management System
+# Student Management System
 
-A simple Student Database Management System developed using MySQL 8.0.45.
-
-## Project Description
-This project manages student records in a MySQL database. It demonstrates basic SQL operations for storing, updating, deleting, searching and sorting student information.
-
-## Technologies Used
-- MySQL 8.0.45
-
-## Database Structure
-Database Name: StudentDB
-
-Table Name: Students
-
-Columns:
-- student_id
-- first_name
-- last_name
-- age
-- gender
-- email
-- course
-- admission_date
+## Project Overview
+The Student Management System is a web-based application developed using Java, JSP, Servlets, JDBC, and MySQL. It helps manage student records efficiently through a simple and user-friendly interface.
 
 ## Features
-- Create database and student table
-- Insert student records
-- Update student details
-- Delete student records
-- Search students by ID and course
-- Count total students
-- Sort records by age and first name
+- Add New Student
+- View All Students
+- Search Students
+- Update Student Details
+- Delete Student Records
+- Database Integration using MySQL
+- Responsive User Interface
+- Student Records Management
+
+## Technologies Used
+- Java
+- JSP
+- Jakarta Servlets
+- JDBC
+- MySQL
+- HTML
+- CSS
+- Apache Tomcat
+- Maven
+- Eclipse IDE
+
+## Database
+Database Name: `studentdb`
+
+Table Name: `students`
+
+Student Details:
+- Student ID
+- First Name
+- Last Name
+- Age
+- Gender
+- Email
+- Course
+- Admission Date
+
+## Project Structure
+```text
+StudentManagementSystem
+│
+├── src/main/java
+│   └── com.vinix.controller
+│       ├── AddStudent.java
+│       ├── ViewStudents.java
+│       ├── SearchStudent.java
+│       ├── EditStudent.java
+│       ├── UpdateStudent.java
+│       └── DeleteStudent.java
+│
+├── src/main/webapp
+│   ├── css
+│   │   └── style.css
+│   ├── index.html
+│   ├── addstudent.html
+│   ├── viewstudents.jsp
+│   └── editstudent.jsp
+│
+└── pom.xml
+```
 
 ## How to Run
-1. Open MySQL Command Line Client.
-2. Open the `student_database.sql` file.
-3. Execute the SQL statements.
-4. Use SELECT queries to view student records.
+1. Clone or download the repository.
+2. Import the project into Eclipse as an Existing Maven Project.
+3. Create the MySQL database named `studentdb`.
+4. Configure the database connection using the `DB_PASSWORD` environment variable.
+5. Run the project on Apache Tomcat 10.1.
+6. Open the application in your browser.
 
 ## Author
 Vaishnavi Bharate
+
+B.Sc. Computer Science Student
