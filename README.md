@@ -72,6 +72,17 @@ StudentManagementSystem
 5. Run the project on Apache Tomcat 10.1.
 6. Open the application in your browser.
 
+## Screenshots
+
+### Dashboard
+![Dashboard](dashboard.png)
+
+### Add Student
+![Add Student](add-student.png)
+
+### View Students
+![View Students](view-students.png)
+
 ## Author
 Vaishnavi Bharate
 
